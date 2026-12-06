@@ -1,2 +1,2 @@
 streamlit
-python-dotenv
+google-genai
