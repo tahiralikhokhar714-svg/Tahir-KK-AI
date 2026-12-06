@@ -1,5 +1,4 @@
-
-import streamlit as st
+import streamlit as st 
 from google import genai
 
 st.set_page_config(
@@ -62,7 +61,7 @@ if question:
     with st.chat_message("assistant"):
         try:
             response = client.models.generate_content(
-                model="gemini-2.5-flash",
+                model="gemini-3.5-flash-lite",",
                 contents=instructions[tool] + "\n" + question
             )
 
